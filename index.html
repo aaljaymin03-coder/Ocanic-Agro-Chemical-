@@ -1,29 +1,92 @@
+04.16 12:08 PM
 <!DOCTYPE html>
 <html>
 <head>
   <title>Ocanic Agro Chemical</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  
   <style>
-    body {font-family: Arial; margin:0; background:#f4f4f4;}
-    header {background:green; color:white; padding:20px; text-align:center;}
-    header h1 {margin:0; font-size:30px;}
-    header p {margin:5px 0 0; font-size:18px;}
+    body {
+      margin:0;
+      font-family: Arial;
+      background:#f4f4f4;
+    }
 
-    section {padding:20px;}
+    header {
+      background: linear-gradient(green, darkgreen);
+      color:white;
+      text-align:center;
+      padding:30px;
+    }
+
+    nav {
+      background:#222;
+      padding:10px;
+      text-align:center;
+    }
+
+    nav a {
+      color:white;
+      margin:0 15px;
+      text-decoration:none;
+      font-size:16px;
+    }
+
+    nav a:hover {
+      color:lightgreen;
+    }
+
+    section {
+      padding:30px;
+    }
+
+    .about {
+      background:white;
+      border-radius:10px;
+      padding:20px;
+      margin-bottom:20px;
+    }
+
+    .products {
+      display:flex;
+      flex-wrap:wrap;
+      gap:20px;
+    }
 
     .product {
       background:white;
-      margin:15px 0;
       padding:15px;
       border-radius:10px;
+      width:300px;
       box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .product img {
+      width:100%;
+      border-radius:10px;
+    }
+
+    .contact {
+      background:white;
+      padding:20px;
+      border-radius:10px;
+    }
+
+    button {
+      background:green;
+      color:white;
+      padding:10px;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
     }
 
     footer {
       background:black;
       color:white;
       text-align:center;
-      padding:10px;
+      padding:15px;
+      margin-top:20px;
     }
   </style>
 </head>
@@ -32,28 +95,65 @@
 
 <header>
   <h1>Ocanic Agro Chemical</h1>
-  <p>Best Quality Agro Products for Farmers 🌱</p>
+  <p>Trusted Agro Solutions for Better Farming </p>
 </header>
 
-<section>
+<nav>
+  <a href="#">Home</a>
+  <a href="#about">About</a>
+  <a href="#products">Products</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <div class="about">
+    <h2>About Us</h2>
+    <p>
+      Ocanic Agro Chemical provides high-quality fertilizers and crop protection products.
+      Our mission is to help farmers achieve better yield and healthy crops using reliable solutions.
+    </p>
+  </div>
+</section>
+
+<section id="products">
   <h2>Our Products</h2>
+  <div class="products">
 
-  <div class="product">
-    <h3>Fertilizer A</h3>
-    <p>Helps in faster plant growth and improves soil fertility.</p>
+    <div class="product">
+      <img src="https://via.placeholder.com/300">
+      <h3>Fertilizer A</h3>
+      <p>Improves soil fertility and boosts plant growth.</p>
+    </div>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/300">
+      <h3>Pesticide B</h3>
+      <p>Protects crops from insects and diseases.</p>
+    </div>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/300">
+      <h3>Growth Booster</h3>
+      <p>Enhances crop productivity and strength.</p>
+    </div>
+
   </div>
+</section>
 
-  <div class="product">
-    <h3>Pesticide B</h3>
-    <p>Protects crops from insects and diseases.</p>
+<section id="contact">
+  <div class="contact">
+    <h2>Contact Us</h2>
+    <p> Email: your@email.com</p>
+
+    <a href="https://wa.me/919879761201">
+      <button>Chat on WhatsApp</button>
+    </a>
   </div>
-
 </section>
 
 <footer>
-  <p>© 2026 Ocanic Agro Chemical</p>
+  <p>© 2026 Ocanic Agro Chemical | All Rights Reserved</p>
 </footer>
 
 </body>
 </html>
-
